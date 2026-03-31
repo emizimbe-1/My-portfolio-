@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Room Booking Application</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Room Booking Application</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Book a Room</h2>
+            <form id="booking-form">
+                <label for="room-type">Room Type:</label>
+                <select id="room-type" name="room-type">
+                    <option value="single">Single</option>
+                    <option value="double">Double</option>
+                    <option value="suite">Suite</option>
+                </select>
+                <label for="check-in">Check-In Date:</label>
+                <input type="date" id="check-in" name="check-in" required>
+                <label for="check-out">Check-Out Date:</label>
+                <input type="date" id="check-out" name="check-out" required>
+                <button type="submit">Book Now</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Booking Summary</h2>
+            <div id="booking-summary"></div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Room Booking Application</p>
+    </footer>
+    <script src="scripts.js"></script>
+</body>
+</html>
